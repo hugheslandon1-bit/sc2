@@ -1,7 +1,7 @@
 # ===== BOT SETTINGS =====
 # Your bot's name and race (use plain strings)
-BOT_NAME = "MyBot"
-BOT_RACE = "Zerg"  # Options: Terran, Protoss, Zerg, Random
+BOT_NAME = "Ghost"
+BOT_RACE = "Terran"  # Options: Terran, Protoss, Zerg, Random
 
 # ===== GAME SETTINGS =====
 # Maps configuration
@@ -22,7 +22,7 @@ MAP_POOL = [
 
 # ===== OPPONENT SETTINGS =====
 # Computer opponent settings (for local games)
-OPPONENT_RACE = "Terran"  # Terran, Zerg, Protoss, Random
+OPPONENT_RACE = "Random"  # Terran, Zerg, Protoss, Random
 OPPONENT_DIFFICULTY = "Medium"  # VeryEasy, Easy, Medium, Hard, VeryHard, etc.
 
 # ===== GAME MODE =====
